@@ -1,0 +1,14 @@
+streamlit
+pandas
+matplotlib
+scikit-learn
+fastapi
+uvicorn
+openpyxl
+mysql-connector-python
+reportlab
+plotly
+folium
+streamlit-folium
+python-dotenv
+requests

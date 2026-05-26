@@ -1,0 +1,8 @@
+version: "3.8"
+services:
+  analytics-app:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8501:8501"
